@@ -1,0 +1,121 @@
+
+Folder highlights
+Quiz application development uses HTML, CSS, and JavaScript for General Knowledge, Science, Sports, Math, and Tech quizzes.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuiZapp</title>
+      <!-- Font Awesome CDN link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+
+<!--Quiz Selection Screen-->
+<div class="quiz_select">
+      <div class="quiz_logo">
+        <h3 class="rainbow-text">QuiZapp</h3>
+    </div>
+    <h2>Select a Quiz Category</h2>
+    <div class="select-quiz">
+    <button class="quiz_btn" data-quiz="quiz1">General Knowledge</button>
+    <button class="quiz_btn" data-quiz="quiz2">Science</button>
+    <button class="quiz_btn" data-quiz="quiz3">Sports</button>
+    <button class="quiz_btn" data-quiz="quiz4">Maths</button>
+    <button class="quiz_btn" data-quiz="quiz5">Technology</button>
+    </div>
+</div>
+
+    <!--Info box-->
+    <div class="info_box">
+        <div class="info-title"><span>Here are the rules for this Quiz</span></div>
+        <div class="info-list">
+            <div class="info">1. You will only <span>have 15 seconds</span> per each questions</div>
+            <div class="info">2. once you select answer it cannot be undone</div>
+            <div class="info">3. You can't select option when timer goes off</div>
+            <div class="info">4. You can't exit quiz while you are playing</div>
+            <div class="info">5. You will get points on the basis of your correct answers</div>
+        </div>
+        <div class="buttons">
+            <button class="quit">Exit Quiz</button>
+            <button class="restart">Continue</button>
+        </div>
+    </div>
+   
+
+
+    <!--Quiz Box-->
+    <div class="quiz_box">
+        <header>
+            <div class="title">QuiZapp</div>
+            <div class="timer">
+                <div class="time_left_txt">Time left</div>
+                <div class="timer_sec">15</div>
+            </div>
+            <div class="time_line"></div>
+        </header>
+
+        <section>
+            <div class="que_text">
+                <!--I have inserted question fron Javascript-->
+            </div>
+
+            <div class="option_list">
+                <!--I have inserted options list fron Javascript-->
+            </div>
+
+            <!--Footer of Quiz Box-->
+            <footer>
+                <div class="total_que">
+                    <!--I have inserted question number fron Javascript-->
+                </div>
+                <button class="next_btn">Next Que</button>
+            </footer>
+        </section>
+    </div>
+
+    <!--Result Box-->
+        <div class="result_box">
+            <div class="icon">
+                <i class="fas fa-crown"></i>
+            </div>
+
+            <div class="complete_text">You have completed the Quiz</div>
+            <div class="score_text">
+                <!--I have inserted score from Javascript-->
+            </div>
+
+            <div class="buttons">
+                <button class="restart">Replay Quiz</button>
+                <button class="quit">Quit Quiz</button>
+                <button class="view_leaderboard">View Leaderboard</button>
+
+            </div>
+        </div>
+   
+        <!--Leaderboard-->
+        <div class="leaderboard_box">
+            <h2 class="rainbow-text">Leaderboard</h2>
+            <ul class="leaderboard_list">
+                <!--Code will be inserted on javascript-->
+            </ul>
+
+            <div class="buttons">
+                <button class="back_to_quiz_select">Back to Quiz Selection</button>
+
+            </div>
+        </div>
+
+    <script src="js/questions.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
